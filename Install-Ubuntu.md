@@ -1,63 +1,78 @@
 # How to Install Ubuntu Desktop
 
-## Step 1: Download Ubuntu Desktop ISO
-1. Visit the official [Ubuntu Downloads page](https://ubuntu.com/download/desktop).
-2. Select the latest version of Ubuntu and click on **Download**.
+Follow these steps to install Ubuntu Desktop on your machine.
 
-![Download Ubuntu](https://example.com/download_ubuntu_image.png)
+## Requirements
 
-## Step 2: Create a Bootable USB
-1. Use a tool like [Rufus](https://rufus.ie) (for Windows) or **Startup Disk Creator** (on Ubuntu) to create a bootable USB.
-2. Select the Ubuntu ISO you downloaded and follow the tool's instructions.
+- USB drive (at least 4 GB)
+- Internet connection
+- PC with minimum 4 GB RAM and 25 GB of free storage
+- [Ubuntu Desktop ISO](https://ubuntu.com/download/desktop)
 
-![Create Bootable USB](https://example.com/create_bootable_usb_image.png)
+## Steps
 
-## Step 3: Boot from USB
-1. Plug in the bootable USB drive into your computer.
-2. Restart your computer and access the boot menu by pressing the appropriate key (usually F12, F2, Esc, or Delete).
-3. Select the USB drive from the list and press Enter.
+### 1. Download the Ubuntu Desktop ISO
 
-![Boot Menu](https://example.com/boot_menu_image.png)
+Go to the official [Ubuntu website](https://ubuntu.com/download/desktop) and download the latest Ubuntu Desktop ISO image.
 
-## Step 4: Try or Install Ubuntu
-1. Once Ubuntu boots, you'll have the option to either **Try Ubuntu** or **Install Ubuntu**. Click on **Install Ubuntu**.
+### 2. Create a Bootable USB Drive
 
-![Try or Install Ubuntu](https://example.com/install_ubuntu_option_image.png)
+Use software like [Rufus](https://rufus.ie/) (Windows) or [Etcher](https://www.balena.io/etcher/) (Linux/Mac) to create a bootable USB drive.
 
-## Step 5: Select Keyboard Layout
-1. Choose your preferred keyboard layout and click **Continue**.
+1. Insert your USB drive.
+2. Open Rufus/Etcher.
+3. Select the downloaded Ubuntu ISO.
+4. Choose the USB drive as the target.
+5. Start the process to create a bootable drive.
 
-![Keyboard Layout](https://example.com/keyboard_layout_image.png)
+### 3. Boot from the USB Drive
 
-## Step 6: Choose Installation Type
-1. Select **Normal installation** for a full Ubuntu setup.
-2. Check the box to **Install third-party software** if necessary.
+1. Restart your computer.
+2. Access your system's boot menu by pressing a key like `Esc`, `F2`, `F10`, `F12`, or `Del` during startup (varies by manufacturer).
+3. Select the USB drive from the boot options.
 
-![Installation Type](https://example.com/installation_type_image.png)
+### 4. Start the Installation Process
 
-## Step 7: Disk Setup
-1. Select the option to **Erase disk and install Ubuntu** or **Something else** if you want to create custom partitions.
+Once Ubuntu starts, you’ll see the option to either try Ubuntu without installing or install Ubuntu directly. Choose **Install Ubuntu**.
 
-![Disk Setup](https://example.com/disk_setup_image.png)
+### 5. Select Keyboard Layout
 
-## Step 8: Set Your Timezone
-1. Select your region and timezone, then click **Continue**.
+Choose your preferred keyboard layout and click **Continue**.
 
-![Timezone Setup](https://example.com/timezone_setup_image.png)
+### 6. Prepare Installation
 
-## Step 9: Create Your User Account
-1. Enter your name, choose a computer name, username, and password, and click **Continue**.
+You’ll have options to:
 
-![User Account](https://example.com/user_account_image.png)
+- **Download updates while installing**: Check this to get the latest updates.
+- **Install third-party software**: Check this to install additional drivers and codecs.
 
-## Step 10: Installation Complete
-1. Ubuntu will now install. Once the installation is complete, click **Restart Now**.
+Click **Continue**.
 
-![Installation Complete](https://example.com/installation_complete_image.png)
+### 7. Installation Type
 
-## Step 11: Log Into Ubuntu
-1. After restarting, remove the USB drive, and you’ll be prompted to log into your new Ubuntu desktop.
+Choose one of the following options:
 
-![Ubuntu Login](https://example.com/ubuntu_login_image.png)
+- **Erase disk and install Ubuntu**: This will delete everything on your hard drive and install Ubuntu.
+- **Something else**: Allows manual partitioning for more control.
 
-And that's it! You've successfully installed Ubuntu Desktop.
+Click **Install Now** after making your selection.
+
+### 8. Set Up User Information
+
+Fill out your name, computer name, and choose a username and password. Click **Continue**.
+
+### 9. Complete the Installation
+
+The installation will take several minutes. Once done, you’ll be prompted to restart your system.
+
+### 10. Remove USB and Reboot
+
+When the system asks you to remove installation media, remove the USB drive and press Enter. Your computer will reboot into Ubuntu Desktop.
+
+## Additional Setup
+
+After installation, you may want to:
+
+- Update your system by running:
+  ```bash
+  sudo apt update && sudo apt upgrade

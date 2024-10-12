@@ -22,7 +22,7 @@ If you're using other GStreamer libraries, e.g. the video library, you have to a
 It is also available in a GIT repository in the subprojects/gst-docs/examples/tutorials subdirectory.
 
 
-`rgb(9, 105, 218)`
+$${\color{subprojects/gst-docs/examples/tutorials}Red}$$
 
 
 The GIT repository can be cloned with:

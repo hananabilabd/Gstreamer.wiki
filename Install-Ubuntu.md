@@ -46,24 +46,19 @@ Insert the USB flash drive into the laptop or PC you want to use to install Ubun
 
 ### 4. Installation Setup
 
- Once the installer has initialised you will be invited to choose your language, will choose English.
-
+ 1. Once the installer has initialised you will be invited to choose your language, will choose English.
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/3/a/3a7fffa914037195d7242fc7edce07242756186f.jpeg)
 
-And then presented with the option to select any accessibility settings your require. Press "Next"
-
+2. And then presented with the option to select any accessibility settings your require. Press "Next"
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/e/0/e0a488479c69165ce348d43b877ff131ab4b1d02.jpeg)
 
-Your keyboard layout. Choose **English (US)**
-
+3. Your keyboard layout. Choose **English (US)**
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/2/0/205b12c3c5c62477fc1975c5f55c133443efbb43.jpeg)
 
-A connect to your network. This will allow Ubuntu to download updates and third party drivers (such as NVIDIA graphics drivers) during installation. Choose which connection you have currently on your computer. 
-
+4. A connect to your network. This will allow Ubuntu to download updates and third party drivers (such as NVIDIA graphics drivers) during installation. Choose which connection you have currently on your computer. 
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/9/9/99680bc1faae75b38af82bc83b1586bf2276eae2.jpeg)
 
-You are then offered the choice to try or install Ubuntu. To proceed, click **Install Ubuntu**.
-
+5. You are then offered the choice to try or install Ubuntu. To proceed, click **Install Ubuntu**.
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/e/0/e03b2b35eb840b7bc31dcb3b21a2395ad4671713.jpeg)
 
 
@@ -74,7 +69,6 @@ For the tutorial we will choose Interactive installation.
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/f/7/f735c2969c6a39079e02bcf7245ad42a928dd7f7.jpeg)
 
 2. choose the Default selection
-
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/d/1/d1d320d5b877f4381179e75c5475124dca6ef812.jpeg)
 
 3. It is recommended to check both of the following boxes.
@@ -154,7 +148,7 @@ Once the installation has completed, you will be prompted to restart your machin
 
 When the system asks you to remove installation media, remove the USB drive and press Enter. Your computer will reboot into Ubuntu Desktop.
 
-#### 12.  Additional Setup
+### 12.  Additional Setup
 
 After installation, you may want to:
 

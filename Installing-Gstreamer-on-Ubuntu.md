@@ -19,13 +19,20 @@ pkg-config --cflags --libs gstreamer-1.0
 If you're using other GStreamer libraries, e.g. the video library, you have to add additional packages after gstreamer-1.0 in the above string (gstreamer-video-1.0 for the video library, for example).
 
 ##### Getting the tutorial's source code
-It is also available in a GIT repository in the subprojects/gst-docs/examples/tutorials subdirectory.
-
-
-$${\color{subprojects/gst-docs/examples/tutorials}Red}$$
+It is also available in a GIT repository in the $${\color{red}subprojects/gst-docs/examples/tutorials}$$ subdirectory.
 
 
 The GIT repository can be cloned with:
 ```bash
 git clone https://gitlab.freedesktop.org/gstreamer/gstreamer
 ```
+##### Building the tutorials
+```bash
+gcc basic-tutorial-1.c -o basic-tutorial-1 `pkg-config --cflags --libs gstreamer-1.0`
+```
+##### Running the tutorials
+To run the tutorials, simply execute the desired tutorial:
+```bash
+./basic-tutorial-1
+```
+

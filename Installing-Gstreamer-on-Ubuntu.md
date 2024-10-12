@@ -21,7 +21,10 @@ If you're using other GStreamer libraries, e.g. the video library, you have to a
 ##### Getting the tutorial's source code
 It is also available in a GIT repository in the subprojects/gst-docs/examples/tutorials subdirectory.
 
-<font color="red">This text is red!</font>
+<p style="color:blue">Make this text blue.</p>
+
+
+
 The GIT repository can be cloned with:
 ```bash
 git clone https://gitlab.freedesktop.org/gstreamer/gstreamer

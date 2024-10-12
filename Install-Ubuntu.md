@@ -133,24 +133,20 @@ Sit back and enjoy the slideshow as Ubuntu installs in the background!
 Once the installation has completed, you will be prompted to restart your machine.
 
 1. Click **Restart** Now.
-
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/0/f/0f64f4d042f78dfebab66df19ea21e350b62b70f.jpeg)
 
 2. When you restart, you will be prompted to remove your USB flash drive from the device. Once you’ve done this, press **ENTER**.
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/3/2/329a4686895ead38fc4638f33fc998d1e395f474.png)
 
 3. Enter your encryption password if you created one.
-
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/a/0/a08587b8e1f2d95865fc734456f60b9fb04e439f.png)
 
 
 4. This is then followed by the login screen, where you can enter your username and password.
-
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/c/a/caa1cbbd80a4be6e3a504aedf69665461b18c0b7.png)
 
 
 5. And that’s it, welcome to your new Ubuntu Desktop!
-
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/f/9/f9921880e30c6dffb3d303fbab17d39ce5e8c1d3.jpeg)
 
 
@@ -158,7 +154,7 @@ Once the installation has completed, you will be prompted to restart your machin
 
 When the system asks you to remove installation media, remove the USB drive and press Enter. Your computer will reboot into Ubuntu Desktop.
 
-## Additional Setup
+#### 12.  Additional Setup
 
 After installation, you may want to:
 

@@ -11,15 +11,19 @@ The elements are GStreamer's basic construction blocks.
 ![](https://gstreamer.freedesktop.org/documentation/tutorials/basic/images/figure-1.png)
 
 ## Pads
-Pads are an element's input and output, where you can connect other elements. They are used to negotiate links and data flow between elements in GStreamer. A pad can be viewed as a “plug” or “port” on an element where links may be made with other elements, and through which data can flow to or from those elements.
- Pads have specific data handling capabilities: a pad can restrict the type of data that flows through it. Links are only allowed between two pads when the allowed data types (capabilities) of the two pads are compatible. Data types are negotiated between pads using a process called caps negotiation. Data types are described by GstCaps.
+1. Pads are an element's input and output, where you can connect other elements. They are used to negotiate links and data flow between elements in GStreamer. 
+2. A pad can source pad or sink pad on an element,source pad produces data, sink pad consumes data.
+![Screenshot from 2024-10-13 16-16-41](https://github.com/user-attachments/assets/2fadc704-6ddd-4d89-91a3-1c1b4350878a)
 
-An analogy may be helpful here. A pad is similar to a plug or jack on a physical device. Consider, for example, a home theater system consisting of an audio amplifier, a DVD player, and a (silent) video projector. Linking the DVD player to the amplifier is allowed because both devices have audio jacks, and linking the projector to the DVD player is allowed because both devices have compatible video jacks. Links between the projector and the amplifier may not be made because the projector and amplifier have different types of jacks. Pads in GStreamer serve the same purpose as the jacks in the home theater system.
+3. Pads have specific data handling capabilities: a pad can restrict the type of data that flows through it. Links are only allowed between two pads when the allowed data types (capabilities) of the two pads are compatible. Data types are negotiated between pads using a process called caps negotiation. 
+
+4. An analogy may be helpful here. A pad is similar to a plug or jack on a physical device. Consider, for example, a home theater system consisting of an audio amplifier, a DVD player, and a (silent) video projector. Linking the DVD player to the amplifier is allowed because both devices have audio jacks, and linking the projector to the DVD player is allowed because both devices have compatible video jacks. Links between the projector and the amplifier may not be made because the projector and amplifier have different types of jacks. Pads in GStreamer serve the same purpose as the jacks in the home theater system.
 
 ## Bins and pipelines
 A bin is a container for a collection of elements. Since bins are subclasses of elements themselves, you can mostly control a bin as if it were an element, thereby abstracting away a lot of complexity for your application. You can, for example change state on all elements in a bin by changing the state of that bin itself. Bins also forward bus messages from their contained children (such as error messages, tag messages or EOS messages).
 
 A pipeline is a top-level bin. It provides a bus for the application and manages the synchronization for its children. As you set it to PAUSED or PLAYING state, data flow will start and media processing will take place. Once started, pipelines will run in a separate thread until you stop them or the end of the data stream is reached.
+
 ![](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/simple-player.png)
 
 ## Handy Elements:

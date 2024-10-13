@@ -20,17 +20,17 @@ The elements are GStreamer's basic construction blocks.
 4. An analogy may be helpful here. A pad is similar to a plug or jack on a physical device. Consider, for example, a home theater system consisting of an audio amplifier, a DVD player, and a (silent) video projector. Linking the DVD player to the amplifier is allowed because both devices have audio jacks, and linking the projector to the DVD player is allowed because both devices have compatible video jacks. Links between the projector and the amplifier may not be made because the projector and amplifier have different types of jacks. Pads in GStreamer serve the same purpose as the jacks in the home theater system.
 
 ## Bins and pipelines
-1. A bin is a container for a collection of elements. 
-2. Since bins are subclasses of elements themselves, you can mostly control a bin as if it were an element.
-
 ![](https://github.com/user-attachments/assets/4205c6e5-9681-4b6b-82da-1bd6cec5a8ba)
 
+1. A bin is a container for a collection of elements. 
+2. Since bins are subclasses of elements themselves, you can mostly control a bin as if it were an element.
 3. A pipeline is a top-level bin. Pipeline = bin + clock + bus 
-A clock is what elements use to synchronize
-It provides a bus for the application and manages the synchronization for its children.
-4. Once started, pipelines will run in a separate thread until you stop them or the end of the data stream is reached.
+4. A clock is what elements use to synchronize.
+5. events are objects sent between elements or from the application to elements. Events can travel upstream and downstream.
+6. messages are objects posted by elements on the pipeline's message bus.
 
 ![](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/simple-player.png)
+
 ![](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/communication.png)
 
 ## Handy Elements:
@@ -122,8 +122,8 @@ gst-launch-1.0 playbin uri=file:///path/to/foo.mp4
 ```
 #### decodebin
 1. This element automatically constructs a decoding pipeline using available decoders and demuxers via auto-plugging until raw media is obtained. 
-2.  It has one sink pad, that u can basically any date to, decodebin will try to figure out what that data is, it could be mp3, mp4, or whatever, then it will try to plug in a demuxer, and depending on each stream that the demuxer exposes, it might plug in a decoder, until it has raw video or audio or text, and then it will expose source pads with that raw video or audio or text,
-It basically a magical bin where u can connect a source then feed it some data, once it figures out how to decode that data, it will expose pads, that u can then do 
+3.  It has one sink pad, that u can basically send any data to, decodebin will try to figure out what that data is, it could be mp3, mp4, or whatever, then it will try to plug in a demuxer, and depending on each stream that the demuxer exposes, it might plug in a decoder, until it has raw video or audio or text, and then it will expose source pads with that raw video or audio or text.
+4. It basically a magical bin where u can connect a source then feed it some data, once it figures out how to decode that data, it will expose pads, that u can then connect it to a sink
 ```bash
 gst-launch-1.0 filesrc location=omar.mp3 ! decodebin ! audioconvert ! audioresample ! autoaudiosink
 ```

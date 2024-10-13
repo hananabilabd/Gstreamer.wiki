@@ -109,7 +109,18 @@ One needs to use separate queue elements in each branch to provide separate thre
 ```bash
 gst-launch-1.0 audiotestsrc ! tee name=t ! queue ! audioconvert ! autoaudiosink t. ! queue ! wavescope ! videoconvert ! autovideosink
 ```
-C
+### Bins
+These are Bin elements which you treat as a single element and they take care of instantiating all the necessary internal pipeline to accomplish their task.
+
+#### playbin
+This element has been extensively used throughout the tutorials. It manages all aspects of media playback, from source to display, passing through demuxing and decoding. It is so flexible and has so many options that a whole set of tutorials are devoted to it.
+
+#### decodebin
+1. This element automatically constructs a decoding pipeline using available decoders and demuxers via auto-plugging until raw media is obtained. 
+2.  It replaces the old decodebin element. It acts like a demuxer, so it offers as many source pads as streams are found in the media.
+```bash
+gst-launch-1.0 filesrc location=omar.mp3 ! decodebin ! audioconvert ! audioresample ! autoaudiosink
+```
 
 
 

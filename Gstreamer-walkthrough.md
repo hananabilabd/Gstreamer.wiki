@@ -12,7 +12,7 @@ The elements are GStreamer's basic construction blocks.
 
 ## Pads
 1. Pads are an element's input and output, where you can connect other elements. They are used to negotiate links and data flow between elements in GStreamer. 
-2. A pad can source pad or sink pad on an element,source pad produces data, sink pad consumes data.
+2. A pad can source pad or sink pad on an element: **source pad produces data, sink pad consumes data**.
 ![Screenshot from 2024-10-13 16-16-41](https://github.com/user-attachments/assets/2fadc704-6ddd-4d89-91a3-1c1b4350878a)
 
 3. Pads have specific data handling capabilities: a pad can restrict the type of data that flows through it. Links are only allowed between two pads when the allowed data types (capabilities) of the two pads are compatible. Data types are negotiated between pads using a process called caps negotiation. 

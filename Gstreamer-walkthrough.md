@@ -25,7 +25,8 @@ The elements are GStreamer's basic construction blocks.
 
 ![](https://github.com/user-attachments/assets/4205c6e5-9681-4b6b-82da-1bd6cec5a8ba)
 
-A pipeline is a top-level bin. It provides a bus for the application and manages the synchronization for its children. As you set it to PAUSED or PLAYING state, data flow will start and media processing will take place. Once started, pipelines will run in a separate thread until you stop them or the end of the data stream is reached.
+3. A pipeline is a top-level bin. It provides a bus for the application and manages the synchronization for its children.
+4. Once started, pipelines will run in a separate thread until you stop them or the end of the data stream is reached.
 
 ![](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/simple-player.png)
 

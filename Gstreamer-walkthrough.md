@@ -25,10 +25,13 @@ The elements are GStreamer's basic construction blocks.
 
 ![](https://github.com/user-attachments/assets/4205c6e5-9681-4b6b-82da-1bd6cec5a8ba)
 
-3. A pipeline is a top-level bin. It provides a bus for the application and manages the synchronization for its children.
+3. A pipeline is a top-level bin. Pipeline = bin + clock + bus 
+A clock is what elements use to synchronize
+It provides a bus for the application and manages the synchronization for its children.
 4. Once started, pipelines will run in a separate thread until you stop them or the end of the data stream is reached.
 
 ![](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/simple-player.png)
+![](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/communication.png)
 
 ## Handy Elements:
 ### File input/output
@@ -119,7 +122,8 @@ gst-launch-1.0 playbin uri=file:///path/to/foo.mp4
 ```
 #### decodebin
 1. This element automatically constructs a decoding pipeline using available decoders and demuxers via auto-plugging until raw media is obtained. 
-2.  It replaces the old decodebin element. It acts like a demuxer, so it offers as many source pads as streams are found in the media.
+2.  It has one sink pad, that u can basically any date to, decodebin will try to figure out what that data is, it could be mp3, mp4, or whatever, then it will try to plug in a demuxer, and depending on each stream that the demuxer exposes, it might plug in a decoder, until it has raw video or audio or text, and then it will expose source pads with that raw video or audio or text,
+It basically a magical bin where u can connect a source then feed it some data, once it figures out how to decode that data, it will expose pads, that u can then do 
 ```bash
 gst-launch-1.0 filesrc location=omar.mp3 ! decodebin ! audioconvert ! audioresample ! autoaudiosink
 ```

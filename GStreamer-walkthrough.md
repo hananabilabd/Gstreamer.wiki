@@ -113,6 +113,19 @@ One needs to use separate queue elements in each branch to provide separate thre
 ```bash
 gst-launch-1.0 audiotestsrc ! tee name=t ! queue ! audioconvert ! autoaudiosink t. ! queue ! wavescope ! videoconvert ! autovideosink
 ```
+
+#### Named elements
+Elements can be named using the name property, in this way complex pipelines involving branches can be created. Names allow linking to elements created previously in the description, and are indispensable to use elements with multiple output pads, like demuxers or tees, for example.
+
+Named elements are referred to using their name followed by a dot.
+```bash
+gst-launch-1.0 videotestsrc ! videoconvert ! tee name=t ! queue ! autovideosink t. ! queue ! autovideosink
+```
+You should see two video windows, showing the same sample video pattern. If you see only one, try to move it, since it is probably on top of the second window.
+
+This example instantiates a videotestsrc, linked to a videoconvert, linked to a tee that a tee copies to each of its output pads everything coming through its input pad). The tee is named simply ‘t’ (using the name property) and then linked to a queue and an autovideosink. The same tee is referred to using ‘t.’ (mind the dot) and then linked to a second queue and a second autovideosink.
+
+
 ### Bins
 These are Bin elements which you treat as a single element and they take care of instantiating all the necessary internal pipeline to accomplish their task.
 

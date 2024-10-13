@@ -19,6 +19,7 @@ A bin is a container for a collection of elements. Since bins are subclasses of 
 
 A pipeline is a top-level bin. It provides a bus for the application and manages the synchronization for its children. As you set it to PAUSED or PLAYING state, data flow will start and media processing will take place. Once started, pipelines will run in a separate thread until you stop them or the end of the data stream is reached.
 [](https://gstreamer.freedesktop.org/documentation/application-development/introduction/images/simple-player.png)
+
 ## Handy Elements:
 ### File input/output
 

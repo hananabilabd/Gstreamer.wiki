@@ -130,7 +130,7 @@ Named elements are referred to using their name followed by a dot.
 ```bash
 gst-launch-1.0 videotestsrc ! videoconvert ! tee name=t ! queue ! autovideosink t. ! queue ! autovideosink
 ```
-You should see two video windows, showing the same sample video pattern. If you see only one, try to move it, since it is probably on top of the second window.
+You should see two video windows, showing the same sample video pattern.
 
 This example instantiates a videotestsrc, linked to a videoconvert, linked to a tee that a tee copies to each of its output pads everything coming through its input pad). The tee is named simply ‘t’ (using the name property) and then linked to a queue and an autovideosink. The same tee is referred to using ‘t.’ (mind the dot) and then linked to a second queue and a second autovideosink.
 
@@ -138,17 +138,19 @@ This example instantiates a videotestsrc, linked to a videoconvert, linked to a 
 ### Bins
 These are Bin elements which you treat as a single element and they take care of instantiating all the necessary internal pipeline to accomplish their task.
 
-#### playbin
-This element has been extensively used throughout the tutorials. It manages all aspects of media playback, from source to display, passing through demuxing and decoding. It is so flexible and has so many options that a whole set of tutorials are devoted to it.
-```bash
-gst-launch-1.0 playbin uri=file:///path/to/foo.mp4
-```
+
 #### decodebin
 1. This element automatically constructs a decoding pipeline using available decoders and demuxers via auto-plugging until raw media is obtained. 
 3.  It has one sink pad, that u can basically send any data to, decodebin will try to figure out what that data is, it could be mp3, mp4, or whatever, then it will try to plug in a demuxer, and depending on each stream that the demuxer exposes, it might plug in a decoder, until it has raw video or audio or text, and then it will expose source pads with that raw video or audio or text.
 4. It basically a magical bin where u can connect a source then feed it some data, once it figures out how to decode that data, it will expose pads, that u can then connect it to a sink
 ```bash
 gst-launch-1.0 filesrc location=omar.mp3 ! decodebin ! audioconvert ! audioresample ! autoaudiosink
+```
+
+#### playbin
+This element has been extensively used throughout the tutorials. It manages all aspects of media playback, from source to display, passing through demuxing and decoding. It is so flexible and has so many options that a whole set of tutorials are devoted to it.
+```bash
+gst-launch-1.0 playbin uri=file:///path/to/foo.mp4
 ```
 
 

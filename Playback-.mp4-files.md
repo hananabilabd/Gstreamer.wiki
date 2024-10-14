@@ -1,4 +1,5 @@
-Now that we know the important elements in GStreamer, we can construct our pipleine to display .mp4 files
+### Pipeline construction
+* Now that we know the important elements in GStreamer, we can construct our pipleine to display .mp4 files
 
 ![image](https://github.com/user-attachments/assets/665b30dd-b55e-4187-98b8-ae7933b6f3b8)
 
@@ -10,7 +11,7 @@ demuxer. ! queue  ! avdec_aac !  audioconvert ! audioresample ! autoaudiosink
 ```
 let's try it on our machines, replacing 'PATH_TO_MP4_FILE' to our desired .mp4 file, we should be able to see & listen to the .mp4 file. 
 
-###### Graph plotted by Gstreamer for our command: 
+##### Graph plotted by Gstreamer for our command: 
 ![output_mp4](https://github.com/user-attachments/assets/cf0416b1-4b54-4bc9-98ab-d30e2b59296c)
 
 

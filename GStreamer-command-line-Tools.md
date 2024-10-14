@@ -1,2 +1,8 @@
-GStreamer comes with several command line tools mostly to help developers get started and prototype there application.
+GStreamer comes with several command line tools mostly to help developers get started and prototype their application.
 
+* [gst-inspect-1.0](https://gstreamer.freedesktop.org/documentation/tools/gst-inspect.html)
+    gst-inspect-1.0 - print info about a GStreamer plugin or element
+
+
+* [gst-launch-1.0](https://gstreamer.freedesktop.org/documentation/tools/gst-launch.html)
+    gst-launch-1.0 is primarily a debugging tool.

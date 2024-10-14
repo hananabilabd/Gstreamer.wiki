@@ -10,6 +10,11 @@ demuxer. ! queue  ! avdec_aac !  audioconvert ! audioresample ! autoaudiosink
 ```
 let's try it on our machines, replacing 'PATH_TO_MP4_FILE' to our desired .mp4 file, we should be able to see & listen to the .mp4 file. 
 
+###### Graph plotted by Gstreamer for our command: 
+![output_mp4](https://github.com/user-attachments/assets/cf0416b1-4b54-4bc9-98ab-d30e2b59296c)
+
+
+
 #### Getting pipeline graphs
 * GStreamer has the capability to output graph files. These are .dot files, readable with free programs like [GraphViz](http://www.graphviz.org/), that describe the topology of your pipeline, along with the caps negotiated in each link.
 * gst-launch-1.0 will create a .dot file at each state change, so you can see the evolution of the caps negotiation.
@@ -32,7 +37,7 @@ dot -Tpng input.dot > mp4_decodebin_pipeline.png
 ```
 ![decodebin](https://github.com/user-attachments/assets/0092df53-19e8-49bf-9e3b-00144a46f888)
 
-![output_mp4](https://github.com/user-attachments/assets/cf0416b1-4b54-4bc9-98ab-d30e2b59296c)
+
 
 
 ** Side task to play with try to play any .mp4 using playbin and graph the output 

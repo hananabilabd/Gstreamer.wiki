@@ -2,7 +2,7 @@ Now that we know the important elements in GStreamer, we can construct our piple
 
 ![image](https://github.com/user-attachments/assets/665b30dd-b55e-4187-98b8-ae7933b6f3b8)
 
-If we translate the image avove using gst-launch we get: 
+If we translate the image above using gst-launch we get: 
 ```bash
 gst-launch-1.0 filesrc location=PATH_TO_MP4_FILE.mp4 ! qtdemux name=demuxer \
 demuxer. ! queue  ! avdec_h264 ! xvimagesink \

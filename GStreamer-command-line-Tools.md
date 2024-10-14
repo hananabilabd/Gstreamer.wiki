@@ -1,5 +1,7 @@
 GStreamer comes with several command line tools mostly to help developers get started and prototype their application.
 
+In the next slides we will see how to use gst-launch-1.0
+
 * [gst-launch-1.0](https://gstreamer.freedesktop.org/documentation/tools/gst-launch.html)
     gst-launch-1.0 is primarily a debugging tool.
 

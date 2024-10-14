@@ -16,9 +16,8 @@ _________________________________
 ### More ?
 1. GStreamer's development framework makes it possible to write any type of streaming multimedia application.
 2. The GStreamer framework is designed to make it easy to write applications that handle audio or video or both. 
-3. It isn't restricted to audio and video, and can process any kind of data flow. The pipeline design is made to have little overhead above what the applied filters induce. 
-4. This makes GStreamer a good framework for designing even high-end audio applications which put high demands on latency.
-5. The framework is based on plugins that will provide the various codec and other functionality. The plugins can be linked and arranged in a pipeline. This pipeline defines the flow of the data. Pipelines can also be edited with a GUI editor and saved as XML so that pipeline libraries can be made with a minimum of effort.
+3. It isn't restricted to audio and video, and can process any kind of data flow.
+4. The framework is based on plugins that will provide the various codec and other functionality. The plugins can be linked and arranged in a pipeline. This pipeline defines the flow of the data. Pipelines can also be edited with a GUI editor and saved as XML so that pipeline libraries can be made with a minimum of effort.
 
 ## Why GStreamer ?
 1. GStreamer is an open-source multimedia framework mainly used to create media applications (streaming, media playback etc.). 

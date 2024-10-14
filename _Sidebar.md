@@ -1,4 +1,4 @@
-  * [What is GStreamer? & Why?](https://github.com/hananabilabd/Gstreamer/wiki/What-&-Why-GStreamer-%3F)
+  * [What is GStreamer? & Why?]()
   * [Ubuntu Installation](https://github.com/hananabilabd/Gstreamer/wiki/Install-Ubuntu)
   * [GStreamer Installation](https://github.com/hananabilabd/Gstreamer/wiki/Installing-Gstreamer-on-Ubuntu)
   * [GStreamer-command-line-Tools](https://github.com/hananabilabd/Gstreamer/wiki/GStreamer-command-line-Tools)

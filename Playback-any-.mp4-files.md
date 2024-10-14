@@ -15,7 +15,7 @@ let's try it on our machines, replacing 'PATH_TO_MP4_FILE' to our desired .mp4 f
 
 
 
-#### Getting pipeline graphs
+### Getting pipeline graphs
 * GStreamer has the capability to output graph files. These are .dot files, readable with free programs like [GraphViz](http://www.graphviz.org/), that describe the topology of your pipeline, along with the caps negotiated in each link.
 * gst-launch-1.0 will create a .dot file at each state change, so you can see the evolution of the caps negotiation.
 We only will need to install graphviz: 
@@ -26,7 +26,7 @@ To obtain .dot files, simply set the GST_DEBUG_DUMP_DOT_DIR environment variable
 ```bash
 export GST_DEBUG_DUMP_DOT_DIR=/PATH_TO_DESIRED_FOLDER/
 ```
-#### Playback .mp4 using decodebin
+### Playback .mp4 using decodebin
 Now let's Try to display any .mp4 file using **decodebin** :
 ```bash
 gst-launch-1.0 filesrc location=t.mp4 ! decodebin name=decoder decoder. ! queue ! audioconvert ! audioresample ! autoaudiosink decoder. ! videoconvert ! xvimagesink
@@ -40,7 +40,7 @@ dot -Tpng input.dot > mp4_decodebin_pipeline.png
 
 
 
-** Side task to play with try to play any .mp4 using playbin and graph the output 
+### Playback .mp4 using playbin and graph the output 
 ``` bash
 gst-launch-1.0 playbin uri=file:///path/to/foo.mp4
 ```

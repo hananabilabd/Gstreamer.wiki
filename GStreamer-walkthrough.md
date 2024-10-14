@@ -79,6 +79,15 @@ If the video is to be output to a window whose size is controlled by the user, i
 gst-launch-1.0 uridecodebin uri=https://gstreamer.freedesktop.org/data/media/sintel_trailer-480p.webm ! videoscale ! video/x-raw,width=178,height=100 ! videoconvert ! autovideosink
 ```
 
+#### v4l2src
+[v4l2src](https://gstreamer.freedesktop.org/documentation/video4linux2/v4l2src.html?gi-language=c) can be used to capture video from v4l2 devices, like webcams and tv cards.
+
+This pipeline shows the video captured from /dev/video0 a webcam that delivers jpeg images.
+```bash
+ gst-launch-1.0 v4l2src ! jpegdec ! xvimagesink
+```
+
+
 ### Audio adapters
 #### audioconvert
 This element converts raw audio buffers between various possible formats. It supports integer to float conversion, width/depth conversion, signedness and endianness conversion and channel transformations.

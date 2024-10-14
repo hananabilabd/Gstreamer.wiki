@@ -17,8 +17,8 @@ This command scales the video to 640x480 resolution before displaying it.
 gst-launch-1.0 v4l2src device=/dev/video0 ! videoconvert ! videoscale ! video/x-raw,width=640,height=480 ! autovideosink
 ```
 
-### using camerabin:
-[CameraBin](https://gstreamer.freedesktop.org/documentation/camerabin/camerabin.html?gi-language=c) is a high-level camera object that encapsulates gstreamer elements, providing an API for controlling a digital camera.
+### using [camerabin](https://gstreamer.freedesktop.org/documentation/camerabin/camerabin.html?gi-language=c):
+CameraBin is a high-level camera object that encapsulates gstreamer elements, providing an API for controlling a digital camera.
 ```bash
  gst-launch-1.0 -v -m camerabin
 ```

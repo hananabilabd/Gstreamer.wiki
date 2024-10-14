@@ -31,7 +31,7 @@ Now let's Try to display any .mp4 file using **decodebin** :
 ```bash
 gst-launch-1.0 filesrc location=t.mp4 ! decodebin name=decoder decoder. ! queue ! audioconvert ! audioresample ! autoaudiosink decoder. ! videoconvert ! xvimagesink
 ```
-Then plot the pipeline: 
+Graph the pipeline: 
 ``` bash
 dot -Tpng input.dot > mp4_decodebin_pipeline.png
 ```
@@ -40,11 +40,11 @@ dot -Tpng input.dot > mp4_decodebin_pipeline.png
 
 
 
-### Playback .mp4 using playbin and graph the output 
+### Playback .mp4 using playbin & graph the output 
 ``` bash
 gst-launch-1.0 playbin uri=file:///path/to/foo.mp4
 ```
-To see the pipeline : 
+Graph the pipeline : 
 ``` bash
 dot -Tpng input.dot > output.png
 ```

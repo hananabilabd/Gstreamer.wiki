@@ -13,16 +13,12 @@ GStreamer Applications:
 * Web browesers
 * Streaming servers and clients
 _________________________________
-### More ?
-1. GStreamer's development framework makes it possible to write any type of streaming multimedia application.
-2. The GStreamer framework is designed to make it easy to write applications that handle audio or video or both. 
-3. It isn't restricted to audio and video, and can process any kind of data flow.
-4. The framework is based on plugins that will provide the various codec and other functionality. The plugins can be linked and arranged in a pipeline. This pipeline defines the flow of the data. Pipelines can also be edited with a GUI editor and saved as XML so that pipeline libraries can be made with a minimum of effort.
-
 ## Why GStreamer ?
-1. GStreamer is an open-source multimedia framework mainly used to create media applications (streaming, media playback etc.). 
-2. The GStreamer framework is designed to make writing applications that handle audio or video easy. It uses plugins that will provide various codecs and other functionalities.
-3. It works on all major operating systems (i.e., Linux, Android, Windows, Max OS X, iOS) 
-4.It runs on all major hardware architectures, including x86, ARM, MIPS, and SPARC. 
-5. It counts with an extensive list of multimedia plugins (encoders, decoders, content filters, etc..) and allows easy integration of 3rd party ones.
+
+1. The GStreamer framework is designed to make it easy to write applications that handle audio or video or both. 
+2. It isn't restricted to audio and video, and can process any kind of data flow.
+3. The framework is based on plugins that will provide the various codec and other functionality. The plugins can be linked and arranged in a pipeline. This pipeline defines the flow of the data. Pipelines can also be edited with a GUI editor and saved as XML so that pipeline libraries can be made with a minimum of effort.
+4. It works on all major operating systems (i.e., Linux, Android, Windows, Max OS X, iOS) 
+5.It runs on all major hardware architectures, including x86, ARM, MIPS, and SPARC. 
+
 

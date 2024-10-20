@@ -55,26 +55,23 @@ Insert the USB flash drive into the laptop or PC you want to use to install Ubun
 3. Your keyboard layout. Choose **English (US)**
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/2/0/205b12c3c5c62477fc1975c5f55c133443efbb43.jpeg)
 
-4. A connect to your network. This will allow Ubuntu to download updates and third party drivers (such as NVIDIA graphics drivers) during installation. Choose which connection you have currently on your computer. 
+4. connect to your network. This will allow Ubuntu to download updates and third party drivers (such as NVIDIA graphics drivers) during installation. Choose which connection you have currently on your computer. 
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/9/9/99680bc1faae75b38af82bc83b1586bf2276eae2.jpeg)
 
 5. You are then offered the choice to try or install Ubuntu. To proceed, click **Install Ubuntu**.
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/e/0/e03b2b35eb840b7bc31dcb3b21a2395ad4671713.jpeg)
 
-
-### 5. Installation setup
-
-1. You will be prompted to choose between Interactive installation and Automated Installation.
+6. You will be prompted to choose between Interactive installation and Automated Installation.
 For the tutorial we will choose Interactive installation.
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/f/7/f735c2969c6a39079e02bcf7245ad42a928dd7f7.jpeg)
 
-2. choose the Default selection
+7. choose the Default selection
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/d/1/d1d320d5b877f4381179e75c5475124dca6ef812.jpeg)
 
-3. It is recommended to check both of the following boxes.
+8. It is recommended to check both of the following boxes.
 ![Ubuntu](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/f/f/ff8b742c5b79efaaed137928080a48b7ad260ba7.jpeg)
 
-### 6. Type of installation
+### 5. Type of installation
 
 This screen allows you to configure your installation. If you would like Ubuntu to be the only operating system on your hard drive, select Erase disk and install Ubuntu.
 
@@ -100,26 +97,26 @@ This option also allows you to encrypt your entire drive using LVM, ZFS or using
 
 
 
-### 7. Create Your Login Details
+### 6. Create Your Login Details
 
 On this screen, you will be prompted to enter your name and the name of your computer as it will appear on the network. Finally, you will create a username and a strong password.
 You can choose to log in automatically or require a password. If you are using your device whilst travelling, it’s recommended to keep “Require my password to log in” enabled.
 
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/7/5/7578560dea014f12ec591489b94be0dd93ec059b.jpeg)
 
-### 8. Choose your Location
+### 7. Choose your Location
 
 Select your location and timezone from the map screen and click Continue. This information will be detected automatically if you are connected to the internet.
 For the Tutorial, I'll choose **Sweden**.
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/8/a/8aa37c2600c1a286facb0331d15c4f5bf848eb00.jpeg)
 
-### 9. Ready to install
+### 8. Ready to install
 
 Clicking **Next** will take you to a summary of your installation configuration to give you a chance to confirm your setup before clicking Install.
 
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/7/5/756b120659d8316585aec66f2fe193252af876e1.jpeg)
 
-### 10. Complete the Installation
+### 9. Complete the Installation
 Sit back and enjoy the slideshow as Ubuntu installs in the background!
 
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/3/c/3c59fffc42c4abbb309495512cff9986cb3fe911.jpeg)
@@ -144,11 +141,11 @@ Once the installation has completed, you will be prompted to restart your machin
 ![](https://ubuntucommunity.s3.us-east-2.amazonaws.com/original/3X/f/9/f9921880e30c6dffb3d303fbab17d39ce5e8c1d3.jpeg)
 
 
-### 11. Remove USB and Reboot
+### 10. Remove USB and Reboot
 
 When the system asks you to remove installation media, remove the USB drive and press Enter. Your computer will reboot into Ubuntu Desktop.
 
-### 12.  Additional Setup
+### 11.  Additional Setup
 
 After installation, you may want to:
 

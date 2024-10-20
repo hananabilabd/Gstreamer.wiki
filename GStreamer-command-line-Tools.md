@@ -7,9 +7,11 @@ In the next slides we will see how to use gst-launch-1.0
     * Verbose (-v) parameter for more information
 
 * [gst-inspect-1.0](https://gstreamer.freedesktop.org/documentation/tools/gst-inspect.html)
-    gst-inspect-1.0 - print info about a GStreamer plugin or element
+   * print info about a GStreamer plugin or element
+   * fundamental plugin the GStreamer core provides
+  ```bash
+    gst-inspect-1.0 coreelements 
+  ```
 
-
-
-–gst-inspect-1.0 coreelements (fundamental plugin the GStreamer core provides)
-–gst-inspect-1.0 identity (element/feature name)
+* 
+gst-inspect-1.0 identity (element/feature name)

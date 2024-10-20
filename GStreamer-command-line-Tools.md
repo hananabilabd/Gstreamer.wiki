@@ -11,3 +11,5 @@ In the next slides we will see how to use gst-launch-1.0
 
 
 
+–gst-inspect-1.0 coreelements (fundamental plugin the GStreamer core provides)
+–gst-inspect-1.0 identity (element/feature name)

@@ -7,7 +7,6 @@ The elements are GStreamer's basic construction blocks.
 1. They process the data as it flows downstream from the source elements (data producers) to the sink elements (data consumers), passing through filter elements.
 2. By chaining together several such elements, you create a pipeline that can do a specific task, for example media playback or capture. 
 3. GStreamer ships with a large collection of elements by default, making the development of a large variety of media applications possible.
-4. Data always flows from a source in the pipeline to a sink, A chain that doesn't have a sink on the end is considered unlinked and will shut down when the first buffer reaches an unlinked pad.
 
 ![](https://gstreamer.freedesktop.org/documentation/tutorials/basic/images/figure-1.png)
 

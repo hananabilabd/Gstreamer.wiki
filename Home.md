@@ -6,6 +6,7 @@ This is a quick guide on how to use GStreamer framework.
     2. How to use the CLI tool to:
         ◦ Start the camera and display the results.
         ◦ Playback any .mp4 files.
+[Presentation](https://docs.google.com/presentation/d/1B7pUErIyfDpgRkRQRjK9YsmfLj7XA6w98Q6JwVEydcQ/edit?usp=sharing)
 
   * [What is GStreamer? & Why?](https://github.com/hananabilabd/Gstreamer/wiki/What-is-GStreamer-&-Why-%3F)
   * [Ubuntu Installation](https://github.com/hananabilabd/Gstreamer/wiki/Install-Ubuntu)
